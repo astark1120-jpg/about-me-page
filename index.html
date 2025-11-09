@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tab title</title>
+    </head>
+    <body>
+    <!-- Content goes here. -->
+    </body>
+</html><!DOCTYPE html>
+<html>
+  <head>
+    <title>About Adam Stark</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>About Adam Stark</h1>
+        <p id="greeting" class="greeting"></p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="introduction">
+        <h2>Introduction</h2>
+        <p>
+          My name is <strong>Adam Stark</strong>. I am <strong>22 years old</strong>,
+          and I’m from <em>Mapleton, Utah</em>. I’ve lived here since I was eight,
+          and it’s very much home for me.
+        </p>
+        <p>
+          This page is a quick introduction to who I am, what I enjoy, and a bit
+          about my family and background.
+        </p>
+      </section>
+
+      <section id="interests">
+        <h2>Interests</h2>
+        <p>
+          Music is a huge part of my life. My favorite band right now is
+          <strong>Black Pontiac</strong>, but I also love
+          <em>indie folk</em> and early <em>2000s pop rock</em>. Whether it’s
+          something chill or something nostalgic, I almost always have a playlist going.
+        </p>
+        <p>
+          I also enjoy watching sports, especially college football and basketball.
+          <strong>BYU</strong> is my team, and I love following their games and seasons.
+        </p>
+        <p>
+          On top of that, I love movies—everything from big blockbuster releases to
+          smaller, story-driven films that stick with you afterward.
+        </p>
+      </section>
+
+      <section id="hobbies">
+        <h2>Hobbies</h2>
+        <p>
+          One of my favorite hobbies is <strong>snowboarding</strong>. I love spending
+          winter days on the mountain, especially when there’s fresh snow and good friends around.
+        </p>
+        <p>
+          I also enjoy playing <strong>video games</strong> as a way to relax and hang out
+          with friends online.
+        </p>
+        <p>
+          Another big hobby for me is <strong>guitar</strong>. I enjoy learning new songs,
+          messing around with chords, and connecting my love of music with actually playing it.
+        </p>
+      </section>
+
+      <section id="family">
+        <h2>Family & Background</h2>
+        <p>
+          My family is from Mapleton, and we’ve lived here for many years. I’m the
+          <strong>5th of 7 children</strong>, with <strong>4 brothers</strong> and
+          <strong>2 sisters</strong>, so there is always something happening and someone to talk to.
+        </p>
+        <p>
+          Because of my dad’s work as a <strong>professor at BYU</strong>, we’ve had the
+          chance to travel to Europe. Those trips have helped me see new places, learn about
+          different cultures, and appreciate the experiences our family has had together.
+        </p>
+      </section>
+    </main>
+
+    <script>
+      const greetingEl = document.getElementById("greeting");
+      const hour = new Date().getHours();
+      let greetingText;
+
+      if (hour < 12) {
+        greetingText = "Good morning!";
+      } else if (hour < 18) {
+        greetingText = "Good afternoon!";
+      } else {
+        greetingText = "Good evening!";
+      }
+
+      greetingEl.textContent = greetingText + " Welcome to my About Me page.";
+
+      // Simple dark mode toggle
+      const toggleButton = document.getElementById("toggle-theme");
+      toggleButton.addEventListener("click", function () {
+        document.body.classList.toggle("dark");
+      });
+    </script>
+  </body>
+</html>
